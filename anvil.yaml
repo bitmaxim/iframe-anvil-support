@@ -12,7 +12,7 @@ services:
 package_name: iframe_anvil_support
 allow_embedding: false
 name: Clone of Tableau in Iframe
-runtime_options: {version: 2, server_version: python2-full, client_version: '2', server_spec: null}
+runtime_options: {version: 2, server_version: python3-full, client_version: '3', server_spec: null}
 metadata: {}
 startup_form: Form1
 db_schema:
