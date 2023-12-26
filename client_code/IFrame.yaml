@@ -1,0 +1,15 @@
+container:
+  type: HtmlTemplate
+  properties: {tooltip: '', background: '', foreground: '', border: '', visible: true,
+    role: null, html: "<div class=\"iframe-wrapper\">\n  <iframe data-anvil-embed\
+      \ width=\"100%\" height=\"800\" style=\"border: none\"></iframe>\n</div>\n\n\
+      <script src=\"https://anvil.works/embed.js\" async></script>\n\n<script>\n \
+      \ function setURL(url) {\n    $(this).find(\"iframe\").attr(\"src\", url);\n\
+      \  }\n</script>\n"}
+  event_bindings: {show: form_show}
+components: []
+custom_component: true
+properties:
+- {name: url, type: string, default_value: '', default_binding_prop: true}
+events:
+- {name: event, default_event: true}
