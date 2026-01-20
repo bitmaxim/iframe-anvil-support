@@ -1,60 +1,58 @@
-correct_dependency_ids: {}
-dependencies: []
-services:
-- source: /runtime/services/tables.yml
-  client_config: {}
-  server_config: {}
-- source: /runtime/services/anvil/users.yml
-  client_config: {require_secure_passwords: true, share_login_status: true, use_email: true,
-    allow_remember_me: true, allow_signup: false, remember_me_seq: 1, enable_automatically: true,
-    confirm_email: false, remember_me_days: 30}
-  server_config: {user_table: 568960}
-package_name: iframe_anvil_support
 allow_embedding: false
-name: Clone of Tableau in Iframe
-runtime_options: {version: 2, server_version: python3-full, client_version: '3', server_spec: null}
-metadata: {}
-startup_form: Form1
+correct_dependency_ids: {}
 db_schema:
   pages:
-    title: Pages
     client: none
-    server: full
     columns:
-    - name: name
-      admin_ui: {width: 200}
+    - admin_ui: {width: 200}
+      name: name
       type: string
-    - name: content
-      admin_ui: {width: 200}
+    - admin_ui: {width: 200}
+      name: content
       type: media
-  users:
-    title: Users
-    client: none
     server: full
+    title: Pages
+  users:
+    client: none
     columns:
-    - name: email
-      admin_ui: {width: 251}
+    - admin_ui: {width: 251}
+      name: email
       type: string
-    - name: groups
-      admin_ui: {width: 217.60000000000002}
-      type: link_multiple
+    - admin_ui: {width: 217.60000000000002}
+      name: groups
       target: null
-    - name: enabled
-      admin_ui: {width: 137}
+      type: link_multiple
+    - admin_ui: {width: 137}
+      name: enabled
       type: bool
-    - name: last_login
-      admin_ui: {width: 200}
+    - admin_ui: {width: 200}
+      name: last_login
       type: datetime
-    - name: name
-      admin_ui: {width: 200}
+    - admin_ui: {width: 200}
+      name: name
       type: string
-    - name: id
-      admin_ui: {width: 200}
+    - admin_ui: {width: 200}
+      name: id
       type: number
-    - name: admin
-      admin_ui: {width: 200}
+    - admin_ui: {width: 200}
+      name: admin
       type: bool
-    - name: password_hash
-      admin_ui: {width: 200}
+    - admin_ui: {width: 200}
+      name: password_hash
       type: string
+    server: full
+    title: Users
+dependencies: []
+metadata: {}
+name: Clone of Tableau in Iframe
+package_name: iframe_anvil_support
 renamed: true
+runtime_options: {client_version: '3', server_spec: null, server_version: python3-full, version: 2}
+services:
+- client_config: {}
+  server_config: {}
+  source: /runtime/services/tables.yml
+- client_config: {allow_remember_me: true, allow_signup: false, confirm_email: false, enable_automatically: true, remember_me_days: 30, remember_me_seq: 1, require_secure_passwords: true, share_login_status: true, use_email: true}
+  server_config: {user_table: 568960}
+  source: /runtime/services/anvil/users.yml
+startup_form: Form1
